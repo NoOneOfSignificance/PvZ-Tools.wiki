@@ -1,4 +1,11 @@
 Versioning history for PvZ Tools. (sorted by latest addition)
+## v1.3.0
+ * Check when the next Character Key is available with pvz.nextkey.
+ * Check Prize Map information with pvz.prizemap.
+ * Check when Rux leaves in GW2 with pvz.ruxgw2.
+ * GW2 and BFN event commands now tells how long until the Mystery Portal/Weekly Event ends as opposed to just having an 
+   end date.
+ * Added two new statuses that the bot can use.
 ## v1.2.0
  * Added the ability to check a BFN character's upgrades.
  * Added pvz.botchangelog to check the current bot changelogs.
