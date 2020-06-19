@@ -1,4 +1,13 @@
 Versioning history for PvZ Tools. (sorted by latest addition)
+## v1.4.0
+ * pvz.nextkey now tells how many keys have already been distributed.
+ * All commands now have a timestamp in the footer.
+ * Added pvz.eventdata.
+ * Added an embed for unknown commands.
+ * Changed commands pvz.bfnevents and pvz.gw2events to pvz.weeklyevent and pvz.mysteryportal.
+ * Added images for BFN Randomizer commands.
+ * Changed the Mystery Portal Embed.
+ * Added Contributors field and link to the support server in pvz.info.
 ## v1.3.0
  * Check when the next Character Key is available with pvz.nextkey.
  * Check Prize Map information with pvz.prizemap.
