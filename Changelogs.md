@@ -1,4 +1,8 @@
 Versioning history for PvZ Tools. (sorted by latest addition)
+## v1.4.1
+ * pvz.ruxgw2 has been changed to pvz.rux
+ * Updated timers for pvz.prizemap and pvz.rux
+ * Added pvz.challenges to view the current BFN Character Challenges.
 ## v1.4.0
  * pvz.nextkey now tells how many keys have already been distributed.
  * All commands now have a timestamp in the footer.
