@@ -1,4 +1,10 @@
 Versioning history for PvZ Tools. (sorted by latest addition)
+## v1.5.0
+ * Garden Warfare 2 Randomizers now feature character images.
+ * Updated pvz.help to show more organized information.
+ * Updated pvz.info.
+ * Added pvz.todo.
+ * Added a new bot status.
 ## v1.4.1
  * pvz.ruxgw2 has been changed to pvz.rux
  * Updated timers for pvz.prizemap and pvz.rux
