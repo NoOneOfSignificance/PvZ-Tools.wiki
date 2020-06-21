@@ -1,4 +1,7 @@
-Versioning history for PvZ Tools. (sorted by latest addition)
+Version history for PvZ Tools. (sorted by latest addition)
+## v1.6.0
+ * pvz.bfnupgs can now display information on a specific upgrade.
+ * pvz.bfnupgs no longer has a placeholder for it's error message.
 ## v1.5.0
  * Garden Warfare 2 Randomizers now feature character images.
  * Updated pvz.help to show more organized information.
