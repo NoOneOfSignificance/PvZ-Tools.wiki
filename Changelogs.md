@@ -1,4 +1,10 @@
 Version history for PvZ Tools. (sorted by latest addition)
+## v1.6.2
+ * Added pvz.arena.
+ * Updated pvz.help.
+ * Added thumbnails to all BFN upgrades.
+## v1.6.1
+ * Added pvz.support.
 ## v1.6.0
  * pvz.bfnupgs can now display information on a specific upgrade.
  * pvz.bfnupgs no longer has a placeholder for it's error message.
