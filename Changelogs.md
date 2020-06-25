@@ -1,4 +1,9 @@
 Version history for PvZ Tools. (sorted by latest addition)
+## v1.7.0
+ * Added pvz.prizemap list
+## v1.6.3
+ * Added Gamemode Randomizers.
+ * Added pvz.ruxbundles.
 ## v1.6.2
  * Added pvz.arena.
  * Updated pvz.help.
